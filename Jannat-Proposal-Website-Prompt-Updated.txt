@@ -1,0 +1,1013 @@
+Build a stunning, romantic, premium-quality proposal website using only HTML, CSS, and JavaScript.
+
+Do NOT use React, Next.js, Vue, Angular, Tailwind, Bootstrap, or any heavy framework.
+
+Allowed:
+• index.html
+• styles.css
+• script.js
+• Local image assets
+• Optional GSAP CDN for premium scroll and motion animation
+• Optional vanilla JavaScript lightbox
+• Optional CSS animations
+• Optional local audio file with manual play button
+
+The website is for a girl named “Jannat”.
+The emotional concept is:
+
+“She is my heaven.”
+
+This is a heartfelt proposal from someone who deeply loves Jannat, but he is not sure whether she loves him back. The website must feel sincere, respectful, emotional, cinematic, mature, and beautiful. It should impress her, but never pressure her.
+
+Important emotional rule:
+Do not make the website manipulative. Do not make the “No” or “I’m sorry” option impossible to click. Do not use guilt. Do not write dramatic lines like “I cannot live without you.” The feeling should be pure, honest, respectful, and safe.
+
+Website title:
+For Jannat, My Little Heaven
+
+Main emotional line:
+“Jannat, tomar naam mane heaven.
+Amar kache tumi tar cheyeo beshi.”
+
+Language:
+Use Banglish mixed with soft English.
+Tone should be romantic, poetic, elegant, mature, and deeply sincere.
+Avoid childish pickup lines.
+Avoid cringe Valentine-style design.
+Avoid too many red hearts.
+Keep it premium and aesthetic.
+
+TECHNICAL REQUIREMENTS
+
+Create a complete working website with these files. The existing image and video assets are already generated; integrate them only. Do not generate any new assets.
+
+Create a complete working website with these files:
+
+/index.html
+/styles.css
+/script.js
+
+Assets folder:
+
+/assets/images/jannat/photo1.png
+/assets/images/jannat/photo2.png
+/assets/images/jannat/photo3.png
+/assets/images/jannat/photo4.png
+/assets/images/jannat/photo5.png
+/assets/images/jannat/photo6.png
+/assets/images/jannat/photo7.png
+/assets/images/jannat/photo8.png
+/assets/images/jannat/photo9.png
+/assets/images/jannat/photo10.png
+/assets/images/jannat/photo11.png
+/assets/images/jannat/photo12.png
+/assets/images/jannat/photo13.png
+/assets/images/jannat/photo14.png
+/assets/images/jannat/photo15.png
+/assets/images/jannat/photo16.png
+/assets/images/jannat/photo17.png
+/assets/images/jannat/photo18.png
+/assets/images/jannat/photo19.png
+/assets/images/jannat/photo20.png
+
+Optional assets:
+
+/assets/audio/soft-romantic-instrumental.mp3
+/assets/images/backgrounds/heaven-sky.jpg
+/assets/images/backgrounds/night-sky.jpg
+/assets/images/backgrounds/clouds.jpg
+
+No backend is required unless a private passcode page is added. If adding a passcode, explain clearly that client-side JavaScript password is not fully secure. If privacy is important, recommend server-side protection.
+
+DESIGN DIRECTION
+
+Overall mood:
+• Heavenly
+• Cinematic
+• Dreamy
+• Premium
+• Soft romantic
+• Aesthetic
+• Peaceful
+• Emotional
+• Elegant
+
+Visual inspiration:
+A private love letter under a night sky, slowly turning into a soft heavenly morning.
+
+Color palette:
+• Deep midnight navy: #080B1F
+• Dark blue-black: #030617
+• Soft rose: #F7B6C8
+• Warm champagne: #F8E7C9
+• Cloud white: #FFF9F2
+• Gold accent: #D9A441
+• Lavender glow: #B7A6FF
+• Soft blush: #FFD6E5
+
+Typography:
+Use Google Fonts.
+
+Import these fonts in HTML:
+• Playfair Display for romantic headings
+• Cormorant Garamond for poetic large text
+• Manrope for clean body text
+• Noto Serif Bengali if Bengali script is used
+
+Typography rules:
+• Big elegant hero title
+• Soft readable paragraph text
+• Strong line height
+• Generous spacing
+• Beautiful editorial hierarchy
+• Mobile text must not overflow
+• Avoid tiny text
+• Avoid too many font styles
+
+Recommended Google Fonts import:
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+LAYOUT STRUCTURE
+
+Create a single-page website with smooth scrolling and these sections:
+
+1. Preloader / Opening Moment
+2. Hero Section
+3. Love Letter Section
+4. Why You Feel Like Heaven Section
+5. Floating Photo Memories
+6. Feeling Timeline
+7. Interactive Sky Section
+8. Cinematic Gallery
+9. Horizontal Filmstrip
+10. Poetic Confession Section
+11. Final Proposal Section
+12. Response Result Section
+13. Closing Footer
+
+SECTION DETAILS
+
+1. PRELOADER / OPENING MOMENT
+
+Create a short elegant preloader.
+
+Visual:
+• Midnight navy background
+• Tiny stars slowly appearing
+• The name “Jannat” glowing softly in champagne gold
+• A small line below:
+  “A little heaven is opening…”
+
+Animation:
+• Fade in the name
+• Stars gently twinkle
+• After 1.5 to 2 seconds, fade into the hero section
+
+Do not make the preloader too long.
+
+2. HERO SECTION
+
+Full-screen cinematic hero section.
+
+Use the strongest photo of Jannat as the main hero visual.
+
+Since there are 20 photos, create a JavaScript photo config array in script.js:
+
+const jannatPhotos = [
+  {
+    src: "assets/images/jannat/photo1.png",
+    alt: "Portrait of Jannat in soft light",
+    role: "hero",
+    caption: "The person who feels like heaven.",
+    objectPositionDesktop: "center center",
+    objectPositionMobile: "center top"
+  },
+  ...
+];
+
+If the developer cannot inspect the photos automatically, make it easy to manually change which photo is used in each section by editing the role property.
+
+Hero design desktop:
+• Left side: emotional text
+• Right side: large cinematic portrait/photo
+• Background: animated night sky, subtle stars, soft clouds, rose and lavender glow
+• Use gradient overlay so text stays readable
+• Add a soft gold rim glow around the photo
+• Add subtle floating light particles
+
+Hero design mobile:
+• Photo should appear beautifully at top or behind the text with a dark gradient overlay
+• Her face must remain fully visible
+• Text must never cover her eyes or face
+• Button must be easy to tap
+• No horizontal scroll
+
+Hero text:
+
+Jannat
+
+Tomar naam mane heaven.
+Amar kache tumi tar cheyeo beshi.
+
+Ami jani na tumi amar jonno ki feel koro,
+but amar moner shobcheye shundor truth ta aaj tomake bolte chai.
+
+Button:
+
+Open this little heaven
+
+Hero animation:
+• Name fades in slowly
+• Subtitle reveals line by line
+• Photo fades in with blur-to-focus
+• Button has gentle breathing glow
+• Stars move very slowly
+• Smooth scroll to the next section when button is clicked
+
+3. LOVE LETTER SECTION
+
+Create a glassmorphism letter card.
+
+Background:
+• Soft clouds
+• Subtle paper texture
+• Warm champagne glow
+• Floating particles
+
+Card design:
+• Frosted glass effect
+• Thin champagne border
+• Large rounded corners
+• Soft shadow
+• Elegant spacing
+
+Text:
+
+Jannat,
+
+Ami jani na tumi amar jonno ki feel koro.
+
+Kintu ami eta jani, tomar presence amar life e ekta alada shanti ene dey.
+
+Tomar naam er meaning jemon heaven, amar chokhe tumi thik temon e ekta shanti, ekta alo, ekta dua.
+
+Ami tomake impress korar jonno fake kichu bolte chai na.
+
+Ami just amar heart-er ekta honest page tomar shamne open korte chai.
+
+Animation:
+• Text lines reveal one by one on scroll
+• Soft fade up
+• 80ms to 140ms stagger
+• No fast typing effect
+• Keep it readable
+
+4. WHY YOU FEEL LIKE HEAVEN SECTION
+
+Section title:
+
+Why you feel like heaven to me
+
+Subtitle:
+
+Kichu reason ache ja ami perfectly explain korte pari na.
+But feel kori, deeply.
+
+Create 5 beautiful floating cards.
+
+Card 1:
+Tomar naam shunlei amar mon calm hoye jay.
+
+Card 2:
+Tomar smile amar kharap din tao soft kore dey.
+
+Card 3:
+Tomar kotha mone porle amar moddhe ekta strange peace ashe.
+
+Card 4:
+Tumi amar kache kono ordinary person na.
+
+Card 5:
+Tumi amar dua-r moto, rare and beautiful.
+
+Design:
+• Cards floating in dreamy layout
+• Glassmorphism
+• Champagne border
+• Rose/lavender glow
+• Subtle hover lift
+• Small star icon using inline SVG, not emoji
+• No cartoon hearts
+
+Motion:
+• Cards reveal on scroll
+• Slight parallax on desktop
+• Simple fade-up on mobile
+• Reduced motion support
+
+5. FLOATING PHOTO MEMORIES
+
+Use 3 to 5 photos of Jannat here.
+
+Design:
+• Premium editorial photo cards
+• Not cheap Polaroid style
+• Soft ivory or translucent glass frame
+• Thin champagne border
+• Gentle rose glow
+• Slight rotation between -3deg and +3deg
+• Layered depth
+• Natural shadow
+
+Section title:
+
+Some little frames that stayed in my heart
+
+Photo card captions:
+
+• Somehow, you became my favourite thought.
+• Tomar smile amar moner weather change kore dey.
+• Just you, being effortlessly beautiful.
+• Ekta chobi, kintu amar kache onek feelings.
+• Maybe heaven looks a little like this.
+
+Important photo rules:
+• Do not stretch photos
+• Keep original aspect ratio
+• Do not crop face badly
+• Do not place text over face
+• Use object-fit: cover only when safe
+• Use object-fit: contain if needed
+• Keep skin tone natural
+• Do not over-filter
+• Use subtle warm grading only
+
+Motion:
+• Cards enter one by one
+• Soft fade up
+• Gentle rotation correction
+• Small cursor parallax on desktop
+• No aggressive 3D movement
+
+6. FEELING TIMELINE SECTION
+
+Section title:
+
+Little moments that made you special
+
+Create a vertical glowing timeline.
+
+Timeline items:
+
+1. The first time tomar naam amar mone stuck hoye gelo.
+2. The way tomar presence amar din change kore dey.
+3. The moment ami realise korlam, eta just crush na.
+4. The truth ami nijer kache hide korte parini.
+5. Aaj ami finally bolte chai: ami tomake khub valobasi.
+
+Design:
+• Thin vertical gold line
+• Glowing dots
+• Dark navy background
+• Soft spotlight
+• Timeline line draws itself on scroll if possible
+• Each item appears slowly
+
+7. INTERACTIVE SKY SECTION
+
+Section title:
+
+If my feelings were a sky…
+
+Create a beautiful interactive star field using vanilla JavaScript canvas.
+
+Requirements:
+• Canvas background with tiny stars
+• Stars slowly move
+• Cursor/touch movement creates soft attraction effect
+• On mobile, stars gently pulse automatically
+• Some stars can softly reveal hidden words:
+  peace
+  dua
+  smile
+  hope
+  Jannat
+  heaven
+
+Do not make it look like a tech demo. It should feel poetic and romantic.
+
+Add this text:
+
+Tahole oi sky-te shobcheye bright star tar naam hoto Jannat.
+
+Performance:
+• Use requestAnimationFrame
+• Keep particle count reasonable
+• Reduce particle count on mobile
+• Stop or reduce animation if prefers-reduced-motion is enabled
+
+8. CINEMATIC GALLERY SECTION
+
+Use 8 to 10 photos here.
+
+Section title:
+
+A little gallery of the person who became my heaven
+
+Design:
+Create an editorial, magazine-inspired gallery layout.
+
+Layout:
+• One large featured image
+• Two medium portrait images
+• One wide cinematic image
+• A clean two-column sequence
+• One full-width emotional image
+• Use varied layout, not a boring equal grid
+
+Interactions:
+• Hover scale 1.02
+• Soft champagne glow
+• Caption appears at bottom in a gradient-safe area
+• Click opens full-screen lightbox
+
+Lightbox requirements:
+• Vanilla JavaScript lightbox
+• Fullscreen overlay
+• Dark blurred background
+• Large selected image
+• Next button
+• Previous button
+• Close button
+• Keyboard navigation:
+  Escape closes
+  Left arrow previous
+  Right arrow next
+• Swipe navigation on mobile if possible
+• Show progress like “01 / 20”
+• Prevent page scroll while open
+• Return focus when closed
+• Buttons must be large and accessible
+
+Photo safety:
+• No awkward face crop
+• No text on face
+• No heavy filters
+• Keep all images respectful and elegant
+
+9. HORIZONTAL FILMSTRIP SECTION
+
+Use 4 to 6 remaining photos.
+
+Section title:
+
+Frames I could look at forever
+
+Design:
+• Dark cinematic strip
+• Photos inside elegant frames
+• Small champagne frame numbers
+• Soft edge fade on left and right
+• Subtle grain texture
+• Gentle glowing border
+
+Motion:
+• Slowly move from right to left
+• Pause on hover
+• Allow drag/swipe if possible
+• Respect reduced motion
+• If duplicate images are used for seamless loop, hide duplicates from screen readers
+
+10. POETIC CONFESSION SECTION
+
+Use one emotionally strong photo beside the text.
+
+Design:
+• Split layout on desktop
+• Photo on one side, text on the other
+• On mobile, photo first, text below
+• Use dark background with soft rose/gold spotlight
+• Photo inside a large cinematic frame
+• Plenty of breathing space
+
+Text:
+
+Ami tomake force korte chai na.
+Ami just amar moner shobcheye shundor truth ta bolte chai.
+
+Jannat,
+
+I love you.
+
+Khub beshi.
+Khub sincerely.
+Khub quietly.
+Kintu pura mon diye.
+
+Animation:
+• Photo fades in softly
+• Text appears line by line
+• Use slow cinematic motion
+• No fast bounce
+• No glitch effect
+
+11. FINAL PROPOSAL SECTION
+
+This is the emotional climax.
+
+Use one of the most beautiful and peaceful photos of Jannat.
+
+Background:
+• Night sky slowly transitions into soft dawn
+• Champagne light
+• Cloud white
+• Pale rose
+• Lavender glow
+• Very subtle particles
+
+Section title:
+
+Will you let me be a small part of your heaven?
+
+Body text:
+
+Jodi tomar mon bole, tahole ami tomar life e ekta honest, caring, loyal manush hisebe thakte chai.
+
+Jodi tomar time lage, ami wait korte parbo.
+
+Jodi tomar answer na hoy, ami tomake still respect korbo.
+
+But amar truth ta holo:
+
+I love you, Jannat.
+
+Buttons:
+1. Yes, I want to know you more
+2. I need time
+3. I’m sorry
+
+Important:
+All three buttons must be visible, clickable, respectful, and accessible.
+Do not make the “I’m sorry” button run away.
+Do not hide any button.
+Do not use manipulative UI.
+
+12. RESPONSE RESULT SECTION
+
+When “Yes, I want to know you more” is clicked:
+
+Show:
+• Soft golden particles
+• Gentle rose petals
+• 3 to 5 joyful photos in a soft animated collage
+• Beautiful message
+
+Message:
+
+Thank you, Jannat.
+Amar heaven aaj aro shundor hoye gelo.
+
+Ami promise korte pari na je ami perfect hobo.
+But ami honest thakbo, caring thakbo,
+and tomake always respect korbo.
+
+When “I need time” is clicked:
+
+Show:
+• Calm background
+• One peaceful photo
+• No sad pressure
+
+Message:
+
+Take your time.
+
+Tomar comfort amar jonno important.
+Ami tomar answer-er age tomar peace ke respect kori.
+
+When “I’m sorry” is clicked:
+
+Show:
+• Calm and respectful visual
+• No guilt animation
+• No sad dramatic music
+
+Message:
+
+Thank you for being honest.
+
+Ami tomake respect kori, always.
+Tomar happiness amar ego-r cheye onek beshi important.
+
+Implementation:
+• Use JavaScript click events
+• Smoothly reveal the selected response
+• Hide or dim the proposal buttons after a selection
+• Add a small “Back to proposal” button if needed
+
+13. CLOSING FOOTER
+
+Text:
+
+Ei website ta just ekta proposal na.
+Eta amar moner shobcheye honest page.
+
+For you, Jannat.
+
+Footer line:
+
+Made with love, respect, and hope.
+
+ANIMATION STYLE
+
+Use premium motion design.
+
+Animation feel:
+• Slow
+• Smooth
+• Romantic
+• Cinematic
+• Elegant
+• Calm
+
+Use:
+• Fade up
+• Blur to focus
+• Soft parallax
+• Star particles
+• Cloud movement
+• Smooth section reveal
+• Button hover glow
+• Photo hover glow
+• Gentle scale from 1.03 to 1
+• Text line reveal
+• Scroll-triggered animation
+
+Avoid:
+• Fast bouncing
+• Cartoon effects
+• Glitch effects
+• Too many hearts
+• Hard zooms
+• Flashing
+• Excessive spinning
+• Overloaded animation
+
+Timing:
+• Standard reveal: 700ms to 1100ms
+• Hero reveal: 1200ms to 1800ms
+• Hover transition: 300ms to 450ms
+• Text stagger: 80ms to 140ms
+• Easing: cubic-bezier(0.22, 1, 0.36, 1)
+
+If using GSAP:
+• Use GSAP for scroll reveal, timeline line drawing, and parallax only
+• Keep animations lightweight
+• Use ScrollTrigger if needed
+• Load GSAP from CDN
+• Website must still look good if GSAP fails
+
+CSS REQUIREMENTS
+
+Use clean CSS custom properties:
+
+:root {
+  --midnight: #080B1F;
+  --deep: #030617;
+  --rose: #F7B6C8;
+  --champagne: #F8E7C9;
+  --cloud: #FFF9F2;
+  --gold: #D9A441;
+  --lavender: #B7A6FF;
+  --blush: #FFD6E5;
+}
+
+CSS style:
+• Mobile-first responsive design
+• Use CSS Grid and Flexbox
+• Use clamp() for responsive typography
+• Use min(), max(), and calc() where useful
+• Use backdrop-filter for glassmorphism
+• Use subtle gradient overlays
+• Use ::before and ::after for decorative light effects
+• Use prefers-reduced-motion media query
+• Use visible focus states
+• Avoid messy repeated CSS
+• No Bootstrap-like generic design
+
+Responsive breakpoints:
+• 360px
+• 390px
+• 430px
+• 768px
+• 1024px
+• 1280px
+• 1440px
+
+Mobile requirements:
+• Must look best on phone
+• Hero must fit beautifully
+• Button must be easy to tap
+• Text must be readable
+• Photos must not be awkwardly cropped
+• No horizontal scrolling
+• No animation lag
+• Gallery must be usable with touch
+
+JAVASCRIPT REQUIREMENTS
+
+Use vanilla JavaScript.
+
+Features to implement:
+• Preloader fade out
+• Smooth scroll for hero button
+• Intersection Observer for scroll reveals
+• Lightbox gallery
+• Keyboard navigation for lightbox
+• Mobile swipe for lightbox if possible
+• Interactive star canvas
+• Proposal button interactions
+• Optional music toggle
+• Reduced-motion detection
+• Filmstrip pause on hover
+• Photo config array
+• Dynamic rendering for gallery and filmstrip if possible
+
+Do not overcomplicate.
+Code should be clean, readable, and commented.
+
+PHOTO CONFIGURATION
+
+Create a photo data array in script.js.
+
+Example:
+
+const jannatPhotos = [
+  {
+    src: "assets/images/jannat/photo1.png",
+    alt: "Portrait of Jannat in soft natural light",
+    role: "hero",
+    caption: "The person who feels like heaven.",
+    objectPositionDesktop: "center center",
+    objectPositionMobile: "center top"
+  },
+  {
+    src: "assets/images/jannat/photo2.png",
+    alt: "A peaceful candid moment of Jannat",
+    role: "floating",
+    caption: "Somehow, you became my favourite thought.",
+    objectPositionDesktop: "center center",
+    objectPositionMobile: "center center"
+  }
+];
+
+Use roles:
+• hero
+• floating
+• gallery
+• filmstrip
+• confession
+• proposal
+• yesResponse
+• timeResponse
+
+If there are not enough manually assigned roles, automatically use remaining photos in gallery.
+
+PHOTO INTEGRATION RULES
+
+There are 20 real photos:
+photo1.png to photo20.png
+
+Use them emotionally across the website.
+
+Suggested distribution:
+• 1 hero photo
+• 3 to 5 floating memory photos
+• 8 to 10 gallery photos
+• 4 to 6 filmstrip photos
+• 1 confession photo
+• 1 final proposal photo
+• 3 to 5 response photos for “Yes”
+
+Photos may be reused across sections when necessary, but avoid obvious repetitive placement.
+
+Do not just dump all 20 into one grid.
+Make every photo feel intentional.
+
+Photo rules:
+• Never stretch or distort
+• Preserve aspect ratio
+• Do not crop face badly
+• Do not cover face with text
+• Keep skin tones natural
+• Apply only subtle romantic colour grading
+• Use object-fit carefully
+• Use object-position controls
+• Use lazy loading for below-the-fold images
+• Use width and height attributes where possible
+• Add privacy-safe alt text
+• Do not expose private location or date in alt text
+• Do not use her photo in public social preview metadata
+
+IMAGE PERFORMANCE
+
+Requirements:
+• Hero image can load eagerly
+• All other images should lazy-load
+• Use loading="lazy" for below-the-fold images
+• Use decoding="async"
+• Use compressed images when possible
+• Remove EXIF/GPS metadata before deployment
+• Avoid downloading all 20 full-resolution photos on first load
+• Keep initial load as light as possible
+• Use CSS background effects instead of huge background videos when possible
+
+PRIVACY REQUIREMENTS
+
+These are personal photos.
+
+Add this inside HTML head:
+
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+
+Do not include her face in Open Graph preview.
+Use a neutral preview title and description.
+
+Open Graph:
+Title: A private page
+Description: A personal message
+Image: Use a neutral sky or cloud image, not Jannat’s photo.
+
+Add this comment in code:
+
+Personal photos should be hosted privately. Anyone with access to the page can still download visible images.
+
+If adding passcode:
+• Add optional passcode screen
+• Explain client-side passcode is only basic privacy
+• For real privacy, use server-side password protection, Netlify password protection, Vercel middleware, or Cloudflare Access
+
+ACCESSIBILITY
+
+Requirements:
+• Semantic HTML
+• Proper headings
+• Alt text for images
+• Buttons should be real button elements
+• Keyboard accessible
+• Visible focus states
+• Reduced motion support
+• Lightbox focus trap if possible
+• Escape closes modal
+• Good contrast
+• No text too small
+• No autoplay audio
+• Music must start only after user clicks play
+
+AUDIO OPTION
+
+Add a small music toggle button.
+
+Text:
+Play soft music
+
+Rules:
+• No autoplay
+• Use local file: assets/audio/soft-romantic-instrumental.mp3
+• Button should show play/pause state
+• Music volume should start low, around 25%
+• If audio file is missing, button should not break the website
+
+SEO / META
+
+This is a private page, so do not optimise for search engines.
+
+Use:
+
+<title>For Jannat, My Little Heaven</title>
+
+Meta description:
+
+A private heartfelt page written with love, respect, and hope.
+
+Robots:
+noindex, nofollow, noarchive, nosnippet
+
+FAVICON
+
+Create a simple inline SVG favicon:
+• Tiny star or moon
+• Champagne colour
+• Midnight background
+
+QUALITY STANDARD
+
+The final website must feel like a premium cinematic personal microsite, not a basic school project.
+
+It should look:
+• Romantic but mature
+• Personal but respectful
+• Stunning but not overloaded
+• Emotional but not manipulative
+• Aesthetic on both mobile and desktop
+• Smooth and lightweight
+
+FINAL CHECKLIST
+
+Before finishing, verify:
+
+• index.html works
+• styles.css works
+• script.js works
+• All 20 image paths are included
+• No image is stretched
+• Faces are not awkwardly cropped
+• Hero works on mobile
+• Gallery lightbox works
+• Keyboard navigation works
+• Proposal buttons work
+• “I’m sorry” button is respectful and clickable
+• Reduced motion mode works
+• No autoplay audio
+• No console errors
+• No horizontal scroll
+• Layout checked at 360px, 390px, 430px, 768px, 1024px, and desktop
+• Website still feels like one cinematic love letter
+
+PRE-GENERATED ASSET INTEGRATION — IMPORTANT
+
+All visual assets and motion videos have ALREADY BEEN GENERATED and are available to use.
+Do NOT generate, regenerate, request, or create any new images, illustrations, backgrounds,
+overlays, videos, or other visual assets. Do not call any image/video generation service.
+Your task is only to integrate the existing files into the website.
+
+Before coding:
+1. Inspect the project directory and identify the exact filenames and formats of all existing assets.
+2. Reuse the supplied/generated assets as they are. Do not rename, overwrite, edit, or replace
+   the originals unless absolutely necessary; prefer referencing them from the code.
+3. If the actual filenames or folders differ from the suggested paths below, update the
+   asset configuration to match the real files. Do not invent filenames or broken paths.
+4. If an expected asset is genuinely missing, use a tasteful CSS fallback and clearly report
+   which file is missing. Do not generate a replacement or fetch unrelated stock media.
+
+Suggested organization (adapt to the real supplied files):
+
+/assets/images/jannat/photo1.png through photo20.png
+/assets/images/backgrounds/heaven-sky.jpg
+/assets/images/backgrounds/night-sky.jpg
+/assets/images/backgrounds/clouds.jpg
+/assets/images/backgrounds/letter-texture.jpg
+/assets/images/backgrounds/jannat-name.png
+/assets/images/overlays/rose-petals.png
+
+/assets/videos/night-sky-loop.mp4
+/assets/videos/rose-petals-loop.mp4
+/assets/videos/particle-loop.mp4
+
+The names above are examples only. Inspect the actual files and use their real paths.
+If the generated assets use WebM, GIF, or another format, use the actual format and path.
+
+How to use the existing assets:
+• Use the existing night-sky background image/video in the opening and hero areas where suitable.
+• Use the existing dawn/heaven background image in the transition or final proposal section.
+• Use the existing letter texture subtly behind or inside the love-letter section.
+• Use the existing rose-petal overlay sparingly; keep text readable and avoid covering Jannat's face.
+• Use the existing Jannat calligraphy/name visual only where it improves the composition.
+• Use the existing motion videos as muted, autoplay, loop, playsinline background media where appropriate.
+• Add a dark/soft gradient overlay over videos when needed for text contrast.
+• Provide a poster image or CSS background fallback so sections still look good if a video
+  cannot load or autoplay is blocked.
+• Keep video files local; do not embed huge base64 assets in HTML or download replacement media.
+• Compress/optimize only copies if needed. Preserve the original generated assets.
+• Use object-fit and object-position carefully. Never stretch images or distort proportions.
+• Respect prefers-reduced-motion: pause or replace moving backgrounds with their still-image
+  versions when reduced motion is enabled.
+• Background videos must be decorative, muted, inaccessible to keyboard focus, and must not
+  interfere with buttons, scrolling, or reading.
+• Avoid playing multiple heavy background videos simultaneously. Use the lightest suitable
+  asset for each section and lazy-load videos below the fold.
+
+Asset mapping:
+Create a clearly commented asset configuration near the top of script.js (or CSS variables
+where more appropriate) that maps each real file to its intended use. Keep all Jannat photo
+configuration and role assignment editable in one place.
+
+Do not use the generated Jannat name graphic as a substitute for accessible HTML text.
+Keep the name and all important messages as real text.
+
+The 20 Jannat portrait photos are also existing supplied assets. Use the exact photo paths
+listed in the PHOTO CONFIGURATION section, adjusting them only if the actual directory
+structure differs.
+
+IMPORTANT FINAL INSTRUCTION
+
+Make the website emotionally powerful, but respectful.
+
+The goal is not to force Jannat to say yes.
+The goal is to make her feel truly seen, valued, respected, and loved.
+
+The final result should feel like:
+
+“A private little heaven made only for Jannat.”
